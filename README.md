@@ -1,3 +1,5 @@
+> **Este jogo mudou:** agora faz parte do [Jogos ao Vivo](https://github.com/viniciuseliel-glitch/jogos) (site e servidor únicos). O site antigo só redireciona para https://viniciuseliel-glitch.github.io/jogos/monta-palavras/
+
 # Monta-Palavras ao Vivo
 
 Jogo multiplayer em tempo real, feito para celular: todo mundo recebe **as mesmas 7 letras** e tenta montar
